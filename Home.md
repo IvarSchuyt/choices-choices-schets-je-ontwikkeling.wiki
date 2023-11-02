@@ -22,3 +22,5 @@ Hier schets ik wat ik moet doen om daar te komen. Ik moet eerst dit jaar mijn as
 ## Praatplaat 
 ![IMG_0267](https://github.com/IvarSchuyt/choices-choices-schets-je-ontwikkeling/assets/112855849/bcc1b9d4-2aa0-4f20-95ff-39cc73c31336)
 In de laatste tekening beeld ik metaforisch uit hoe ik mijn CMD-diploma ga halen. Ik doorloop de stappen die ik net heb genoemd en vervolgens blijf ik mijn best doen bij CMD totdat ik mijn bachelor haal.
+
+Nadat ik dit getekend had, bespraken Danique en ik onze tekeningen. https://github.com/Daniquedejong/choices-choices-schets-je-ontwikkeling/wiki/2.-Ontwerpen#brainstormen
