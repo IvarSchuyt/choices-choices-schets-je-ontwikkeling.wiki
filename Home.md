@@ -12,6 +12,8 @@ Toen ik mijn spinnenweb had getekend liep Charley langs onze tafel. Ze vroeg me 
 ## Ik over een jaar
 ![IMG_0244](https://github.com/IvarSchuyt/choices-choices-schets-je-ontwikkeling/assets/112855849/9b70f1a4-c212-4ef6-8f3d-45f98336f9ed)
 
+In deze tekening laat ik zien dat ik over een jaar CMD wil volgen om vervolgens mijn bachelor te halen.
+
 ## Tijdlijn
 ![IMG_0246](https://github.com/IvarSchuyt/choices-choices-schets-je-ontwikkeling/assets/112855849/92910232-c1b0-4e35-ac08-0a47a8627535)
 
