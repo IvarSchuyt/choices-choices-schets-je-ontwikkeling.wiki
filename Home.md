@@ -17,5 +17,8 @@ In deze tekening laat ik zien dat ik over een jaar CMD wil volgen om vervolgens 
 ## Tijdlijn
 ![IMG_0246](https://github.com/IvarSchuyt/choices-choices-schets-je-ontwikkeling/assets/112855849/92910232-c1b0-4e35-ac08-0a47a8627535)
 
+Hier schets ik wat ik moet doen om daar te komen. Ik moet eerst dit jaar mijn assessments halen en meelopen bij CMD. Daarna moet ik mijn FDND-diploma halen en mij inschrijven bij CMD.
+
 ## Praatplaat 
 ![IMG_0267](https://github.com/IvarSchuyt/choices-choices-schets-je-ontwikkeling/assets/112855849/bcc1b9d4-2aa0-4f20-95ff-39cc73c31336)
+In de laatste tekening beeld ik metaforisch uit hoe ik mijn CMD-diploma ga halen. Ik doorloop de stappen die ik net heb genoemd en vervolgens blijf ik mijn best doen bij CMD totdat ik mijn bachelor haal.
